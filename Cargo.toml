@@ -195,3 +195,10 @@ consts = "consts"
 
 [workspace.metadata.cargo-machete]
 ignored = ["log", "anyhow", "serde"]
+
+# gpui-pre 家族跟随 folio 的 fork（stretch/逐元素字体平滑等扩展 API 在 fork 上）。
+# 快照升级时与 folio 根清单的六处 rev 一并顺延。
+[patch.crates-io]
+gpui-pre = { git = "https://github.com/panzhifu/gpui-folio", rev = "1ed3ae3b0c15aef27b4165502d9cd910c1d121b8" }
+gpui-pre-wgpu = { git = "https://github.com/panzhifu/gpui-folio", rev = "1ed3ae3b0c15aef27b4165502d9cd910c1d121b8" }
+gpui-pre-platform = { git = "https://github.com/panzhifu/gpui-folio", rev = "1ed3ae3b0c15aef27b4165502d9cd910c1d121b8" }

@@ -4400,8 +4400,7 @@ dependencies = [
 [[package]]
 name = "gpui-pre"
 version = "0.3.14"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ab22c23c1304a0b3f34f64568f59a4ce2abbfab3727273a90c66b37924d31089"
+source = "git+https://github.com/panzhifu/gpui-folio?rev=1ed3ae3b0c15aef27b4165502d9cd910c1d121b8#1ed3ae3b0c15aef27b4165502d9cd910c1d121b8"
 dependencies = [
  "accesskit",
  "anyhow",
@@ -4409,6 +4408,7 @@ dependencies = [
  "async-task",
  "backtrace",
  "bitflags 2.13.1",
+ "bytemuck",
  "chrono",
  "criterion",
  "derive_more 2.1.1",
@@ -4701,8 +4701,7 @@ dependencies = [
 [[package]]
 name = "gpui-pre-platform"
 version = "0.3.14"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "86a2a4a341e905e5dfd6f128ff829509a4053f75e29aa34fa58537a0a3a03ed5"
+source = "git+https://github.com/panzhifu/gpui-folio?rev=1ed3ae3b0c15aef27b4165502d9cd910c1d121b8#1ed3ae3b0c15aef27b4165502d9cd910c1d121b8"
 dependencies = [
  "anyhow",
  "console_error_panic_hook",
@@ -4877,8 +4876,7 @@ dependencies = [
 [[package]]
 name = "gpui-pre-wgpu"
 version = "0.3.14"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2bbfee2ae183cf4bf5b1ee3a73f2b8fd726f0b78861b0c950308f6e9d0a33f2c"
+source = "git+https://github.com/panzhifu/gpui-folio?rev=1ed3ae3b0c15aef27b4165502d9cd910c1d121b8#1ed3ae3b0c15aef27b4165502d9cd910c1d121b8"
 dependencies = [
  "anyhow",
  "bytemuck",
