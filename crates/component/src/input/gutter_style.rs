@@ -97,6 +97,7 @@ impl EditorLineNumberRenderer for GutterStyle {
                 weight: body_style.font_weight,
                 style: body_style.font_style,
                 stretch: gpui::FontStretch::default(),
+                width: None,
             },
             color,
             // Body annotations describe editable text, not the gutter labels.
