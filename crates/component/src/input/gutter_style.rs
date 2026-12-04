@@ -87,6 +87,8 @@ impl EditorLineNumberRenderer for GutterStyle {
         let run = TextRun {
             len: label.len(),
             font: Font {
+                    stretch: gpui::FontStretch::default(),
+                    width: None,
                 family: self
                     .line_number_font_family
                     .as_ref()

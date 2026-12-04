@@ -54,8 +54,6 @@
 // handle are the runtime talking to itself.
 #[cfg(feature = "gpui-fast")]
 pub extern crate gpui_fast as gpui;
-#[cfg(feature = "gpui-fast")]
-extern crate gpui_fast_platform as gpui_platform;
 // The `gpui-component` catalog is written against the public API, as any
 // embedding host's catalog is, so it names this crate the way they do.
 #[cfg(feature = "components")]

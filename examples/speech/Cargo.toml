@@ -16,4 +16,3 @@ libc = "0.2"
 workspace = true
 
 [features]
-gpui-fast = ["gpui-kit/gpui-fast"]

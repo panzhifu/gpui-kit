@@ -11,4 +11,3 @@ gpui-kit.workspace = true
 workspace = true
 
 [features]
-gpui-fast = ["gpui-kit/gpui-fast"]

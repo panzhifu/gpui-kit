@@ -12,4 +12,3 @@ gpui-component-story = { path = "../../crates/story" }
 workspace = true
 
 [features]
-gpui-fast = ["gpui-kit/gpui-fast"]

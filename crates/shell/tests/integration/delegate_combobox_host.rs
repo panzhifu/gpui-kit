@@ -1,6 +1,4 @@
 #![cfg(feature = "components")]
-#[cfg(feature = "gpui-fast")]
-extern crate gpui_fast as gpui;
 
 #[path = "../../src/components/shell/delegate_combobox/mod.rs"]
 mod delegate_combobox;

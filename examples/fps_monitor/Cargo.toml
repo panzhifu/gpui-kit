@@ -13,4 +13,3 @@ gpui-fps.workspace = true
 workspace = true
 
 [features]
-gpui-fast = ["gpui-fps/gpui-fast"]

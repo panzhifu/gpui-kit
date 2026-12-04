@@ -14,4 +14,3 @@ regex = "1"
 workspace = true
 
 [features]
-gpui-fast = ["gpui-kit/gpui-fast"]

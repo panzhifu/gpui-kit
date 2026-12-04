@@ -1,6 +1,4 @@
 #![cfg(feature = "components")]
-#[cfg(feature = "gpui-fast")]
-extern crate gpui_fast as gpui;
 
 use gpui_shell::gpui as shell_gpui;
 

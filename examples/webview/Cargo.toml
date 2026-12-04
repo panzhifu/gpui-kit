@@ -10,10 +10,10 @@ inspector = []
 
 [dependencies]
 # GPUI Fast lets the example's menu render above the page; `gpui-webview` follows the Kit.
-gpui-kit = { workspace = true, features = ["gpui-fast"] }
+gpui-kit = { workspace = true, features = [] }
 
 # WebView dependencies
-gpui-webview = { path = "../../crates/webview", features = ["gpui-fast"] }
+gpui-webview = { path = "../../crates/webview", features = [] }
 wry = "0.57.3"
 
 [lints]

@@ -15,4 +15,3 @@ gpui-kit = { workspace = true, features = ["test-support"] }
 workspace = true
 
 [features]
-gpui-fast = ["gpui-kit/gpui-fast"]

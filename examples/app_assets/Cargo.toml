@@ -14,4 +14,3 @@ rust-embed = { version = "8", features = ["interpolate-folder-path"] }
 workspace = true
 
 [features]
-gpui-fast = ["gpui-kit/gpui-fast"]

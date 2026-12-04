@@ -27,15 +27,6 @@ gpui-pre = [
     "gpui-component?/gpui-pre",
     "gpui-kit/gpui-pre",
 ]
-gpui-fast = [
-    "dep:gpui-fast",
-    "dep:gpui-fast-platform",
-    "gpui-base/gpui-fast",
-    "gpui-fps/gpui-fast",
-    "gpui-component?/gpui-fast",
-    "gpui-kit/gpui-fast",
-    "gpui-webview?/gpui-fast",
-]
 default = ["gpui-pre", "quickjs", "components", "webview"]
 # The `gpui-component` catalog (`gpui_shell::components`), which scripts import
 # as `"gpui-component"`. Without it the runtime binds `gpui-base` only and does
@@ -45,7 +36,7 @@ components = ["dep:gpui-component"]
 # page, through `gpui-webview`. GPUI overlays render above the page only with
 # GPUI Fast's window composition, so this selects GPUI Fast for the whole
 # runtime; on Linux a page needs an X11 or XWayland window.
-webview = ["components", "gpui-fast", "dep:gpui-webview", "dep:wry"]
+webview = ["components", "dep:gpui-webview", "dep:wry"]
 # The scripting engine. See `src/engine/mod.rs` for the surface an engine has
 # to provide; QuickJS is the only implementation today, and the feature exists
 # so a second one can be added without the seam having to be invented first.
@@ -59,9 +50,7 @@ quickjs = [
 
 [dependencies]
 gpui = { workspace = true, optional = true }
-gpui-fast = { workspace = true, optional = true }
 gpui_platform = { workspace = true, optional = true, features = ["multithreaded"] }
-gpui-fast-platform = { workspace = true, optional = true, features = ["multithreaded"] }
 gpui-base = { workspace = true, features = ["inspector"] }
 gpui-fps.workspace = true
 gpui-component = { workspace = true, features = ["syntect"], optional = true }
@@ -113,7 +102,6 @@ tracing.workspace = true
 
 [dev-dependencies]
 gpui = { workspace = true, features = ["test-support"] }
-gpui-fast = { workspace = true, features = ["test-support"] }
 gpui-base = { workspace = true, features = ["test-support"] }
 gpui-component = { workspace = true, features = ["test-support"] }
 

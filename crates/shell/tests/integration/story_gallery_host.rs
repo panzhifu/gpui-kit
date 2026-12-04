@@ -1,6 +1,4 @@
 #![cfg(feature = "components")]
-#[cfg(feature = "gpui-fast")]
-extern crate gpui_fast as gpui;
 
 use std::{ops::Deref as _, path::Path};
 

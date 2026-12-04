@@ -6,10 +6,6 @@
 //! file is only the entry point: with the `components` feature it carries the
 //! `gpui-component` catalog, without it the empty catalog of the bare runtime.
 
-#[cfg(feature = "gpui-fast")]
-extern crate gpui_fast as gpui;
-#[cfg(feature = "gpui-fast")]
-extern crate gpui_fast_platform as gpui_platform;
 
 fn main() {
     #[cfg(feature = "components")]
